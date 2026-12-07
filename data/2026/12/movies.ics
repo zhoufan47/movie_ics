@@ -6,6 +6,40 @@ METHOD:PUBLISH
 X-WR-CALNAME:豆瓣电影 - 2026年12月
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
+SUMMARY:🎬 戴高乐之战：淬炼时代
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+UID:35524329@douban-movie-calendar
+DESCRIPTION:电影：戴高乐之战：淬炼时代\n类型：剧情 / 传
+ 记 / 历史\n地区：法国\n豆瓣链接：https://movie.douban.com/sub
+ ject/35524329/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 偷偷藏不住
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+UID:37452950@douban-movie-calendar
+DESCRIPTION:电影：偷偷藏不住\n类型：剧情 / 爱情\n地区：
+ 中国大陆\n豆瓣链接：https://movie.douban.com/subject/37452950/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 灰耳朵也是勇士
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+UID:38905091@douban-movie-calendar
+DESCRIPTION:电影：灰耳朵也是勇士\n类型：历史 / 动画 / 冒
+ 险\n地区：中国大陆\n豆瓣链接：https://movie.douban.com/subjec
+ t/38905091/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 园长妈妈
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+UID:39027305@douban-movie-calendar
+DESCRIPTION:电影：园长妈妈\n类型：纪录片\n地区：中国大
+ 陆\n豆瓣链接：https://movie.douban.com/subject/39027305/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 复仇者联盟5
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
@@ -14,12 +48,46 @@ DESCRIPTION:电影：复仇者联盟5\n类型：动作 / 科幻 / 冒险\n
  地区：美国\n豆瓣链接：https://movie.douban.com/subject/36011202/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:🎬 师生
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:37365832@douban-movie-calendar
+DESCRIPTION:电影：师生\n类型：剧情\n地区：中国大陆\n豆
+ 瓣链接：https://movie.douban.com/subject/37365832/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 倒“忌”时
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+UID:37930778@douban-movie-calendar
+DESCRIPTION:电影：倒“忌”时\n类型：悬疑 / 惊悚 / 恐怖\n
+ 地区：中国大陆\n豆瓣链接：https://movie.douban.com/subject/379
+ 30778/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:🎬 沙丘3
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 UID:36787273@douban-movie-calendar
 DESCRIPTION:电影：沙丘3\n类型：剧情 / 动作 / 科幻\n地区：
  美国\n豆瓣链接：https://movie.douban.com/subject/36787273/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 愤怒的小鸟3
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:35060143@douban-movie-calendar
+DESCRIPTION:电影：愤怒的小鸟3\n类型：喜剧 / 动作 / 动画\n
+ 地区：美国\n豆瓣链接：https://movie.douban.com/subject/35060143/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 五月天5525大电影：昨日重现
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:39065432@douban-movie-calendar
+DESCRIPTION:电影：五月天5525大电影：昨日重现\n类型：纪
+ 录片 / 音乐\n地区：中国大陆\n豆瓣链接：https://movie.douba
+ n.com/subject/39065432/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎬 活久久
@@ -36,5 +104,86 @@ DTEND;VALUE=DATE:20270101
 UID:38412138@douban-movie-calendar
 DESCRIPTION:电影：狼牙行动\n类型：动作 / 犯罪\n地区：中
  国大陆\n豆瓣链接：https://movie.douban.com/subject/38412138/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 骗我一辈子
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:37469798@douban-movie-calendar
+DESCRIPTION:电影：骗我一辈子\n类型：剧情 / 喜剧 / 家庭\n
+ 地区：中国大陆\n豆瓣链接：https://movie.douban.com/subject/374
+ 69798/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 花谢花又开
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+UID:37435646@douban-movie-calendar
+DESCRIPTION:电影：花谢花又开\n类型：剧情\n地区：中国大
+ 陆\n豆瓣链接：https://movie.douban.com/subject/37435646/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 悲惨世界 ⭐8.3
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+UID:36778103@douban-movie-calendar
+DESCRIPTION:电影：悲惨世界\n状态：正在影院上映\n豆瓣评
+ 分：8.3\n地区：法国\n导演：弗雷德·卡瓦耶\n豆瓣链接：
+ https://movie.douban.com/subject/36778103/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 目击者约瑟芬 ⭐8.3
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+UID:36963105@douban-movie-calendar
+DESCRIPTION:电影：目击者约瑟芬\n状态：正在影院上映\n豆
+ 瓣评分：8.3\n地区：美国\n导演：贝丝·德阿拉霍\n豆瓣链
+ 接：https://movie.douban.com/subject/36963105/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 蛛楼 ⭐6.4
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+UID:36886420@douban-movie-calendar
+DESCRIPTION:电影：蛛楼\n状态：正在影院上映\n豆瓣评分：6
+ .4\n地区：美国 英国 西班牙\n导演：安格尔·戈麦斯·埃
+ 尔南德斯\n豆瓣链接：https://movie.douban.com/subject/36886420/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 余生有你
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+UID:33384223@douban-movie-calendar
+DESCRIPTION:电影：余生有你\n状态：正在影院上映\n地区：
+ 中国大陆\n导演：谭华\n豆瓣链接：https://movie.douban.com/sub
+ ject/33384223/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 编个丈夫 ⭐7.4
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+UID:36618556@douban-movie-calendar
+DESCRIPTION:电影：编个丈夫\n状态：正在影院上映\n豆瓣评
+ 分：7.4\n地区：美国 英国\n导演：埃莉诺·威尔逊 亚历克
+ 斯·休斯顿·费希尔\n豆瓣链接：https://movie.douban.com/subject
+ /36618556/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 请不走的门神
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+UID:35115882@douban-movie-calendar
+DESCRIPTION:电影：请不走的门神\n状态：正在影院上映\n地
+ 区：中国大陆 中国香港\n导演：张忠华\n豆瓣链接：https:
+ //movie.douban.com/subject/35115882/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 西游记之真假美猴王
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+UID:35496649@douban-movie-calendar
+DESCRIPTION:电影：西游记之真假美猴王\n状态：正在影院上
+ 映\n地区：中国大陆\n导演：刘炜 周磊 高俊杰\n豆瓣链接
+ ：https://movie.douban.com/subject/35496649/
 END:VEVENT
 END:VCALENDAR

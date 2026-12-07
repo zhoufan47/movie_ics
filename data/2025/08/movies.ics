@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:豆瓣电影 - 2025年8月
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-SUMMARY:🎬 落叶球 ⭐7.1
-DTSTART;VALUE=DATE:20250813
-DTEND;VALUE=DATE:20250814
-UID:35699905@douban-movie-calendar
-DESCRIPTION:电影：落叶球\n状态：正在影院上映\n豆瓣评分
- ：7.1\n地区：德国 格鲁吉亚\n导演：亚历山大·科贝里泽
- \n豆瓣链接：https://movie.douban.com/subject/35699905/
+SUMMARY:🎬 顾炎武
+DTSTART;VALUE=DATE:20250830
+DTEND;VALUE=DATE:20250831
+UID:37505711@douban-movie-calendar
+DESCRIPTION:电影：顾炎武\n状态：正在影院上映\n地区：中
+ 国大陆\n导演：袁俊平\n豆瓣链接：https://movie.douban.com/sub
+ ject/37505711/
 END:VEVENT
 END:VCALENDAR

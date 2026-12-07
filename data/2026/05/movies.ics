@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:豆瓣电影 - 2026年5月
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-SUMMARY:🎬 后室 ⭐6.7
+SUMMARY:🎬 后室 ⭐6.6
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 UID:36235977@douban-movie-calendar
 DESCRIPTION:电影：后室\n状态：正在影院上映\n豆瓣评分：6
- .7\n地区：美国 加拿大\n导演：凯恩·帕森斯\n豆瓣链接：
+ .6\n地区：美国 加拿大\n导演：凯恩·帕森斯\n豆瓣链接：
  https://movie.douban.com/subject/36235977/
 END:VEVENT
 END:VCALENDAR

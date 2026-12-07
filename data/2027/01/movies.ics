@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Douban Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:豆瓣电影 - 2027年1月
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+SUMMARY:🎬 勇敢者游戏3：失控世界
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+UID:34927979@douban-movie-calendar
+DESCRIPTION:电影：勇敢者游戏3：失控世界\n类型：喜剧 / 
+ 动作 / 奇幻\n地区：美国\n豆瓣链接：https://movie.douban.com/
+ subject/34927979/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎬 我们的太空
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+UID:37522788@douban-movie-calendar
+DESCRIPTION:电影：我们的太空\n类型：儿童 / 奇幻 / 家庭\n
+ 地区：中国大陆\n豆瓣链接：https://movie.douban.com/subject/375
+ 22788/
+END:VEVENT
+END:VCALENDAR

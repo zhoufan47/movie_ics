@@ -25,57 +25,20 @@ DESCRIPTION:电影：大熊雨林\n状态：正在影院上映\n豆瓣评
  /subject/33422507/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 惊魂迷影
-DTSTART;VALUE=DATE:20260918
-DTEND;VALUE=DATE:20260919
-UID:38215445@douban-movie-calendar
-DESCRIPTION:电影：惊魂迷影\n状态：正在影院上映\n地区：
- 中国大陆\n导演：徐捷\n豆瓣链接：https://movie.douban.com/sub
- ject/38215445/
+SUMMARY:🎬 追光者
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+UID:38686811@douban-movie-calendar
+DESCRIPTION:电影：追光者\n状态：正在影院上映\n地区：中
+ 国大陆\n导演：邱怀阳\n豆瓣链接：https://movie.douban.com/sub
+ ject/38686811/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎬 敦煌英雄 ⭐6.0
+SUMMARY:🎬 红衣新娘
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
-UID:35244246@douban-movie-calendar
-DESCRIPTION:电影：敦煌英雄\n状态：正在影院上映\n豆瓣评
- 分：6.0\n地区：中国大陆\n导演：曹盾\n豆瓣链接：https://
- movie.douban.com/subject/35244246/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 老江湖 ⭐4.6
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-UID:35840408@douban-movie-calendar
-DESCRIPTION:电影：老江湖\n状态：正在影院上映\n豆瓣评分
- ：4.6\n地区：中国大陆\n导演：刘誉 李太阁\n豆瓣链接：h
- ttps://movie.douban.com/subject/35840408/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 死亡禁区实录 ⭐4.5
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-UID:37380650@douban-movie-calendar
-DESCRIPTION:电影：死亡禁区实录\n状态：正在影院上映\n豆
- 瓣评分：4.5\n地区：中国大陆\n导演：王晟赫\n豆瓣链接
- ：https://movie.douban.com/subject/37380650/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 红孩儿火焰山之王
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-UID:37054065@douban-movie-calendar
-DESCRIPTION:电影：红孩儿火焰山之王\n状态：正在影院上映
- \n地区：中国大陆\n导演：何状志 文静 谢嘉业\n豆瓣链接
- ：https://movie.douban.com/subject/37054065/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 野兽之心 ⭐7.3
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-UID:36828393@douban-movie-calendar
-DESCRIPTION:电影：野兽之心\n状态：正在影院上映\n豆瓣评
- 分：7.3\n地区：美国\n导演：大卫·阿耶\n豆瓣链接：https:
- //movie.douban.com/subject/36828393/
+UID:37407445@douban-movie-calendar
+DESCRIPTION:电影：红衣新娘\n状态：正在影院上映\n地区：
+ 中国大陆\n豆瓣链接：https://movie.douban.com/subject/37407445/
 END:VEVENT
 END:VCALENDAR

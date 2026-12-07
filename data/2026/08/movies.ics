@@ -15,40 +15,4 @@ DESCRIPTION:电影：汪汪队立大功大电影3：勇闯恐龙岛\n状
  导演：卡尔·布伦克尔\n豆瓣链接：https://movie.douban.com/sub
  ject/36791178/
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 欢迎来龙餐馆 ⭐8.7
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
-UID:35811064@douban-movie-calendar
-DESCRIPTION:电影：欢迎来龙餐馆\n状态：正在影院上映\n豆
- 瓣评分：8.7\n地区：中国大陆\n导演：文牧野\n豆瓣链接
- ：https://movie.douban.com/subject/35811064/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 空枪 ⭐7.2
-DTSTART;VALUE=DATE:20260819
-DTEND;VALUE=DATE:20260820
-UID:37508847@douban-movie-calendar
-DESCRIPTION:电影：空枪\n状态：正在影院上映\n豆瓣评分：7
- .2\n地区：中国大陆 中国香港\n导演：韩延\n豆瓣链接：ht
- tps://movie.douban.com/subject/37508847/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 肖申克的救赎 ⭐9.7
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-UID:1292052@douban-movie-calendar
-DESCRIPTION:电影：肖申克的救赎\n状态：正在影院上映\n豆
- 瓣评分：9.7\n地区：美国\n导演：弗兰克·德拉邦特\n豆瓣
- 链接：https://movie.douban.com/subject/1292052/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎬 密档 ⭐6.7
-DTSTART;VALUE=DATE:20260828
-DTEND;VALUE=DATE:20260829
-UID:35209727@douban-movie-calendar
-DESCRIPTION:电影：密档\n状态：正在影院上映\n豆瓣评分：6
- .7\n地区：中国大陆\n导演：郑大圣\n豆瓣链接：https://movi
- e.douban.com/subject/35209727/
-END:VEVENT
 END:VCALENDAR

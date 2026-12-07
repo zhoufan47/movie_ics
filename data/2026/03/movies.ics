@@ -6,12 +6,12 @@ METHOD:PUBLISH
 X-WR-CALNAME:豆瓣电影 - 2026年3月
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
-SUMMARY:🎬 当猪会飞
-DTSTART;VALUE=DATE:20260314
-DTEND;VALUE=DATE:20260315
-UID:38352241@douban-movie-calendar
-DESCRIPTION:电影：当猪会飞\n状态：正在影院上映\n地区：
- 德国\n导演：丹妮丝·里德迈尔\n豆瓣链接：https://movie.dou
- ban.com/subject/38352241/
+SUMMARY:🎬 深度安静 ⭐6.8
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+UID:35211934@douban-movie-calendar
+DESCRIPTION:电影：深度安静\n状态：正在影院上映\n豆瓣评
+ 分：6.8\n地区：中国台湾 意大利\n导演：沈可尚\n豆瓣链
+ 接：https://movie.douban.com/subject/35211934/
 END:VEVENT
 END:VCALENDAR

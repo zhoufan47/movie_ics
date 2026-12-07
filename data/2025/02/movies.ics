@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Douban Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:豆瓣电影 - 2025年2月
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+SUMMARY:🎬 喜欢了你一整个青春 ⭐6.8
+DTSTART;VALUE=DATE:20250227
+DTEND;VALUE=DATE:20250228
+UID:36494168@douban-movie-calendar
+DESCRIPTION:电影：喜欢了你一整个青春\n状态：正在影院上
+ 映\n豆瓣评分：6.8\n地区：中国台湾\n导演：庄景燊\n豆瓣
+ 链接：https://movie.douban.com/subject/36494168/
+END:VEVENT
+END:VCALENDAR

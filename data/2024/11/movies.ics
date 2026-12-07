@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Douban Movie Calendar//CN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:豆瓣电影 - 2024年11月
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+SUMMARY:🎬 好东西 ⭐8.9
+DTSTART;VALUE=DATE:20241122
+DTEND;VALUE=DATE:20241123
+UID:36154853@douban-movie-calendar
+DESCRIPTION:电影：好东西\n状态：正在影院上映\n豆瓣评分
+ ：8.9\n地区：中国大陆\n导演：邵艺辉\n豆瓣链接：https://
+ movie.douban.com/subject/36154853/
+END:VEVENT
+END:VCALENDAR
